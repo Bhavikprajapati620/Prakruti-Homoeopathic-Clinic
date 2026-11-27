@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# LLM-oriented site summaries
+# https://www.prakritihomoeopathicclinic.com/llms.txt
+# https://www.prakritihomoeopathicclinic.com/llm.txt
+
+Sitemap: https://www.prakritihomoeopathicclinic.com/sitemap.xml

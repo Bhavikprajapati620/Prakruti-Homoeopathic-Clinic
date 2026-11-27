@@ -1,0 +1,10 @@
+# Prakriti Homoeopathic Clinic
+
+> Compatibility alias for agents looking for `/llm.txt`. The canonical LLM guidance file is `/llms.txt`.
+
+Prakriti Homoeopathic Clinic is a patient-centred homoeopathic clinic in Bhuyangdev, Ahmedabad, led by Dr. Kavita Purohit (BHMS | PG Diploma in Counselling Psychology). In-clinic and online consultations are available by prior appointment. Phone / WhatsApp: +91 99252 90519.
+
+## Canonical file
+
+- [llms.txt](https://www.prakritihomoeopathicclinic.com/llms.txt): Full LLM-oriented site summary, page index, areas of care, and contact details
+- [Site overview (Markdown)](https://www.prakritihomoeopathicclinic.com/about-clinic.md): Concise clinic facts for language models
