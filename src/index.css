@@ -1242,9 +1242,21 @@ textarea {
   margin-bottom: 0.35rem;
 }
 
-.contact-card a {
+.contact-card a:not(.btn) {
   color: var(--teal);
   font-weight: 600;
+}
+
+.contact-card .btn-primary {
+  color: #fff;
+}
+
+.contact-card .btn-gold {
+  color: #10241c;
+}
+
+.contact-card .btn-outline {
+  color: var(--forest);
 }
 
 .map-frame {
