@@ -1,40 +1,54 @@
 # Prakriti Homoeopathic Clinic
 
-> Individualised Care. Compassionate Healing. A patient-centred homoeopathic clinic in Bhuyangdev, Ahmedabad, led by Dr. Kavita Purohit (BHMS | PG Diploma in Counselling Psychology). In-clinic and online consultations by prior appointment.
+> Individualised Care. Compassionate Healing. Patient-centred homoeopathic clinic in Bhuyangdev, Memnagar, Ahmedabad, led by Dr. Kavita Purohit (BHMS | PGDP – Counselling Psychology, Reg. No. G-34562). In-clinic and online consultations by prior appointment.
 
-Prakriti Homoeopathic Clinic provides individualised homoeopathic consultations with detailed case-taking and responsible healthcare guidance. Homoeopathy is an alternative system of medicine; consultations should not replace proven diagnostic procedures, prescribed medicines, vaccinations, or necessary medical treatment. Information on this website is for general education only and is not medical diagnosis or treatment advice.
+Prakriti Homoeopathic Clinic provides individualised homoeopathic consultations with detailed case-taking and responsible healthcare guidance. Homoeopathy is an alternative system of medicine; consultations should not replace proven diagnostic procedures, prescribed medicines, vaccinations, or necessary medical treatment. Website content is for general education only.
 
-Contact: phone / WhatsApp +91 99252 90519. Address: Shop No. 41, Akshat Apartment, Near BD Rao Bhrambhatt Hall, Bhuyangdev, Ahmedabad – 380052, Gujarat, India. Timings: Monday–Saturday 11:00 AM–1:30 PM and 4:00 PM–8:00 PM; Sunday 11:00 AM–1:00 PM.
+## Entity facts (GEO / local)
+
+- **Business name:** Prakriti Homoeopathic Clinic
+- **Doctor:** Dr. Kavita Purohit, BHMS (Mumbai), PGDP – Counselling Psychology
+- **Registration:** G-34562
+- **Phone / WhatsApp:** +91 99252 90519
+- **Address:** 41, Akshat Apartment, Swami Vivekanand Circle, Nr. BD Rao Bhrambhatt Hall, Bhuyangdev Society, Memnagar, Ahmedabad – 380052, Gujarat, India
+- **Google Maps / Business profile:** https://share.google/WFpxxh82rQ8zAN1wg
+- **Timings:** Mon–Sat 10:30 AM–1:00 PM and 4:00 PM–7:30 PM; Sunday 10:00 AM–1:00 PM
+- **Languages:** English, Hindi, Gujarati (as applicable in consultation)
+- **Website:** https://www.prakritihomoeopathicclinic.com/
 
 ## Core pages
 
-- [Site overview (Markdown)](https://www.prakritihomoeopathicclinic.com/about-clinic.md): Clinic summary, doctor, contact, timings, and care philosophy
-- [Home](https://www.prakritihomoeopathicclinic.com/): Welcome, areas of consultation, and booking CTA
-- [About the clinic](https://www.prakritihomoeopathicclinic.com/about): Mission, vision, values, and patient-centred approach
+- [Site overview (Markdown)](https://www.prakritihomoeopathicclinic.com/about-clinic.md): Concise clinic facts for language models
+- [Home](https://www.prakritihomoeopathicclinic.com/): Welcome, areas of consultation, reviews, clinic photos, booking CTA
+- [About the clinic](https://www.prakritihomoeopathicclinic.com/about): Mission, vision, values, clinic space
 - [About the doctor](https://www.prakritihomoeopathicclinic.com/doctor): Dr. Kavita Purohit profile and consultation focus
-- [Homoeopathic approach](https://www.prakritihomoeopathicclinic.com/our-approach): Principles of similars, individualisation, and consultation process
+- [Homoeopathic approach](https://www.prakritihomoeopathicclinic.com/our-approach): Principles of similars, individualisation, responsible care
 - [How we consult](https://www.prakritihomoeopathicclinic.com/how-we-consult): Six-step consultation journey
-- [Online consultation](https://www.prakritihomoeopathicclinic.com/online-consultation): How remote consultations work and limitations
-- [Book appointment](https://www.prakritihomoeopathicclinic.com/book-appointment): Request in-clinic or online appointment via WhatsApp
-- [Contact](https://www.prakritihomoeopathicclinic.com/contact): Address, phone, timings, map, and enquiry form
-- [FAQ](https://www.prakritihomoeopathicclinic.com/faq): Common questions about consultations, medicines, and appointments
+- [Online consultation](https://www.prakritihomoeopathicclinic.com/online-consultation): Remote consultations and limitations
+- [Book appointment](https://www.prakritihomoeopathicclinic.com/book-appointment): In-clinic or online appointment request
+- [Contact](https://www.prakritihomoeopathicclinic.com/contact): Address, phone, timings, map, Google Business link
+- [FAQ](https://www.prakritihomoeopathicclinic.com/faq): Appointments, medicines, online visits, clinic location
+- [Why choose us](https://www.prakritihomoeopathicclinic.com/why-choose-us): Care differentiators and patient experiences
+- [Health library](https://www.prakritihomoeopathicclinic.com/health-library): Educational topic lists
 
 ## Areas of care
 
-- [Areas of care index](https://www.prakritihomoeopathicclinic.com/areas-of-care): All consultation categories
-- [Skin & dermatological complaints](https://www.prakritihomoeopathicclinic.com/areas-of-care/skin): Acne, eczema, psoriasis, and related skin concerns
-- [Respiratory health](https://www.prakritihomoeopathicclinic.com/areas-of-care/respiratory): Cold, cough, allergic rhinitis, asthma-related concerns
-- [Women's healthcare](https://www.prakritihomoeopathicclinic.com/areas-of-care/womens-health): Menstrual concerns, PCOS-related queries, menopause-related concerns
-- [Digestive health](https://www.prakritihomoeopathicclinic.com/areas-of-care/digestive): Acidity, gastritis, constipation, diarrhoea, IBS-related concerns
-- [Children's health](https://www.prakritihomoeopathicclinic.com/areas-of-care/children): Recurrent infections, cold and cough, appetite and growth queries
-- [Hair & scalp health](https://www.prakritihomoeopathicclinic.com/areas-of-care/hair): Hair fall, alopecia patterns, dandruff, premature greying
-- [General health & well-being](https://www.prakritihomoeopathicclinic.com/areas-of-care/general): Headaches, backache, joint pain, fatigue
-- [Emotional well-being & stress](https://www.prakritihomoeopathicclinic.com/areas-of-care/emotional): Stress, anxiety-related concerns, sleep and mood changes
+- [Areas of care index](https://www.prakritihomoeopathicclinic.com/areas-of-care)
+- [Skin & dermatological complaints](https://www.prakritihomoeopathicclinic.com/areas-of-care/skin)
+- [Respiratory health](https://www.prakritihomoeopathicclinic.com/areas-of-care/respiratory)
+- [Women's healthcare](https://www.prakritihomoeopathicclinic.com/areas-of-care/womens-health)
+- [Digestive health](https://www.prakritihomoeopathicclinic.com/areas-of-care/digestive)
+- [Children's health](https://www.prakritihomoeopathicclinic.com/areas-of-care/children)
+- [Hair & scalp health](https://www.prakritihomoeopathicclinic.com/areas-of-care/hair)
+- [General health & well-being](https://www.prakritihomoeopathicclinic.com/areas-of-care/general)
+- [Emotional well-being & stress](https://www.prakritihomoeopathicclinic.com/areas-of-care/emotional)
 
-## Optional
+## Primary local keywords
 
-- [Why choose us](https://www.prakritihomoeopathicclinic.com/why-choose-us): Individual attention, case-taking, education, and responsible guidance
-- [Health library](https://www.prakritihomoeopathicclinic.com/health-library): Educational topic lists for patients and families
-- [Sitemap](https://www.prakritihomoeopathicclinic.com/sitemap.xml): Machine-readable list of public URLs
-- [robots.txt](https://www.prakritihomoeopathicclinic.com/robots.txt): Crawler access rules
-- [Compatibility alias](https://www.prakritihomoeopathicclinic.com/llm.txt): Short pointer to this file for agents looking for `/llm.txt`
+homoeopathic clinic Ahmedabad; homeopathy doctor Bhuyangdev; homeopath Memnagar; Dr Kavita Purohit; online homeopathy consultation Ahmedabad; Prakriti Homoeopathic Clinic; homeopathy for skin / PCOS / children / hair fall Ahmedabad
+
+## Machine files
+
+- [Sitemap](https://www.prakritihomoeopathicclinic.com/sitemap.xml)
+- [robots.txt](https://www.prakritihomoeopathicclinic.com/robots.txt)
+- [llm.txt alias](https://www.prakritihomoeopathicclinic.com/llm.txt)

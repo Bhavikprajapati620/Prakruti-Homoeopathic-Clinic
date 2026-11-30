@@ -3,6 +3,8 @@ import { useEffect } from 'react'
 import { Navbar } from './Navbar'
 import { Footer } from './Footer'
 import { Seo } from './Seo'
+import { Breadcrumbs } from './Breadcrumbs'
+import { RelatedLinks } from './RelatedLinks'
 import { WhatsAppIcon } from './WhatsAppIcon'
 import { whatsappLink } from '../data/clinic'
 
@@ -15,10 +17,15 @@ export function Layout() {
 
   return (
     <>
+      <a className="skip-link" href="#main-content">
+        Skip to main content
+      </a>
       <Seo />
       <Navbar />
+      <Breadcrumbs />
       <main id="main-content" className="page-enter" key={location.pathname}>
         <Outlet />
+        <RelatedLinks />
       </main>
       <Footer />
       <a

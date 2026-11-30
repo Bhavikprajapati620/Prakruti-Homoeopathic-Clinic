@@ -1,12 +1,13 @@
 {
   "name": "Prakriti Homoeopathic Clinic",
   "short_name": "Prakriti Clinic",
-  "description": "Individualised homoeopathic consultations with Dr. Kavita Purohit in Bhuyangdev, Ahmedabad.",
+  "description": "Individualised homoeopathic consultations with Dr. Kavita Purohit in Bhuyangdev, Memnagar, Ahmedabad. In-clinic and online appointments.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#f7faf8",
   "theme_color": "#14382E",
   "lang": "en-IN",
+  "categories": ["medical", "health", "lifestyle"],
   "icons": [
     {
       "src": "/prakriti_logo.png",

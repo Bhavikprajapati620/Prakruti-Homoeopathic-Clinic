@@ -18,7 +18,9 @@ export function HowWeConsult() {
           <div className="steps">
             {consultationSteps.map((item, index) => (
               <Reveal key={item.step} delay={index * 70} className="step">
-                <div className="step-num">{item.step}</div>
+                <div className="step-num" id={`step-${item.step}`}>
+                  {item.step}
+                </div>
                 <div>
                   <h3>{item.title}</h3>
                   <p>{item.text}</p>

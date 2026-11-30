@@ -14,6 +14,18 @@ export function Footer() {
               <br />
               Reg. No. {clinic.doctor.registration}
             </p>
+            <p style={{ color: 'rgba(255,255,255,0.65)', marginTop: '0.75rem', fontSize: '0.9rem' }}>
+              {clinic.address.lines.map((line) => (
+                <span key={line}>
+                  {line}
+                  <br />
+                </span>
+              ))}
+              Phone:{' '}
+              <a href={`tel:+91${clinic.phone}`} style={{ color: 'var(--gold-mist)' }}>
+                {clinic.phoneDisplay}
+              </a>
+            </p>
             <p style={{ marginTop: '0.85rem' }}>
               <a
                 href={clinic.address.googleMapsUrl}
@@ -29,9 +41,13 @@ export function Footer() {
           <div>
             <h4>Areas of Care</h4>
             <div className="footer-links">
-              <span>Skin · Hair · Respiratory</span>
-              <span>Women’s Health · Children’s Health</span>
-              <span>Digestive · General · Emotional Well-being</span>
+              <Link to="/areas-of-care/skin">Skin & Dermatological</Link>
+              <Link to="/areas-of-care/respiratory">Respiratory Health</Link>
+              <Link to="/areas-of-care/womens-health">Women’s Healthcare</Link>
+              <Link to="/areas-of-care/children">Children’s Health</Link>
+              <Link to="/areas-of-care/digestive">Digestive Health</Link>
+              <Link to="/areas-of-care/hair">Hair & Scalp</Link>
+              <Link to="/areas-of-care">All areas →</Link>
             </div>
           </div>
 
@@ -41,17 +57,23 @@ export function Footer() {
               <Link to="/">Home</Link>
               <Link to="/about">About Us</Link>
               <Link to="/doctor">About Doctor</Link>
-              <Link to="/areas-of-care">Areas of Care</Link>
+              <Link to="/how-we-consult">How We Consult</Link>
               <Link to="/online-consultation">Online Consultation</Link>
               <Link to="/health-library">Health Library</Link>
               <Link to="/faq">FAQ</Link>
               <Link to="/contact">Contact Us</Link>
+              <Link to="/book-appointment">Book Appointment</Link>
             </div>
           </div>
         </div>
 
         <p className="footer-disclaimer">{disclaimer}</p>
-        <p className="footer-bottom">© {new Date().getFullYear()} {clinic.name}. All Rights Reserved | Developed by <a href="https://www.caxtra.com" target="_blank" rel="noopener noreferrer">Caxtra</a></p>
+        <p className="footer-bottom">
+          © {new Date().getFullYear()} {clinic.name}. All Rights Reserved | Developed by{' '}
+          <a href="https://www.caxtra.com" target="_blank" rel="noopener noreferrer">
+            Caxtra
+          </a>
+        </p>
       </div>
     </footer>
   )
