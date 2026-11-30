@@ -22,6 +22,10 @@ export const clinic = {
     short: 'Bhuyangdev, Memnagar, Ahmedabad – 380052',
     mapsQuery:
       '41 Akshat Apartment, Swami Vivekanand Circle, Near BD Rao Bhrambhatt Hall, Bhuyangdev Society, Memnagar, Ahmedabad 380052',
+    googleMapsUrl: 'https://share.google/WFpxxh82rQ8zAN1wg',
+    // Embed uses business name so the iframe shows the Google Business listing
+    mapsEmbedUrl:
+      'https://www.google.com/maps?q=Prakriti+Homoeopathic+Clinic,+41+Akshat+Apartment,+Swami+Vivekanand+Circle,+Bhuyangdev+Society,+Memnagar,+Ahmedabad+380052&z=16&output=embed',
   },
   timings: [
     {

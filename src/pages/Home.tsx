@@ -200,6 +200,14 @@ export function Home() {
                 <Link to="/contact" className="btn btn-outline">
                   Contact Details
                 </Link>
+                <a
+                  href={clinic.address.googleMapsUrl}
+                  className="btn btn-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Google Maps
+                </a>
               </div>
             </div>
           </Reveal>

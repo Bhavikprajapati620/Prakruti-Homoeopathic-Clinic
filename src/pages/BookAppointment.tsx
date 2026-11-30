@@ -57,6 +57,15 @@ export function BookAppointment() {
                   {line}
                 </p>
               ))}
+              <a
+                className="btn btn-outline"
+                href={clinic.address.googleMapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ marginTop: '0.85rem' }}
+              >
+                Find us on Google Maps
+              </a>
             </div>
           </div>
         </div>

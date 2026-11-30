@@ -212,7 +212,8 @@ export function buildMedicalClinicJsonLd() {
         name: 'Online Homoeopathic Consultation',
       },
     ],
-    sameAs: [`https://wa.me/${clinic.whatsapp}`],
+    hasMap: clinic.address.googleMapsUrl,
+    sameAs: [`https://wa.me/${clinic.whatsapp}`, clinic.address.googleMapsUrl],
   }
 }
 

@@ -5,8 +5,6 @@ import { Reveal } from '../components/Reveal'
 import { clinic, telLink, whatsappLink } from '../data/clinic'
 
 export function Contact() {
-  const mapsSrc = `https://www.google.com/maps?q=${encodeURIComponent(clinic.address.mapsQuery)}&output=embed`
-
   return (
     <>
       <PageHero
@@ -45,6 +43,15 @@ export function Contact() {
                   {line}
                 </p>
               ))}
+              <a
+                className="btn btn-outline"
+                href={clinic.address.googleMapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ marginTop: '0.85rem' }}
+              >
+                Find us on Google Maps
+              </a>
             </div>
 
             <div>
@@ -85,14 +92,45 @@ export function Contact() {
                 <AppointmentForm />
               </div>
             </div>
-            <iframe
-              className="map-frame"
-              title="Clinic location map"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              src={mapsSrc}
-              style={{ marginTop: '1rem' }}
-            />
+            <div style={{ marginTop: '1rem' }}>
+              <div
+                style={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'baseline',
+                  gap: '1rem',
+                  marginBottom: '0.65rem',
+                }}
+              >
+                <h3 style={{ margin: 0 }}>Clinic on Google Maps</h3>
+                <a
+                  href={clinic.address.googleMapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ color: 'var(--teal)', fontWeight: 600, fontSize: '0.92rem' }}
+                >
+                  Open in Google →
+                </a>
+              </div>
+              <iframe
+                className="map-frame"
+                title="Prakriti Homoeopathic Clinic on Google Maps"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+                src={clinic.address.mapsEmbedUrl}
+              />
+              <p style={{ marginTop: '0.75rem', fontSize: '0.9rem' }}>
+                <a
+                  href={clinic.address.googleMapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ color: 'var(--teal)', fontWeight: 600 }}
+                >
+                  View our Google Business profile →
+                </a>
+              </p>
+            </div>
           </Reveal>
         </div>
       </section>

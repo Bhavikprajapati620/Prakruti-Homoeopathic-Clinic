@@ -14,6 +14,16 @@ export function Footer() {
               <br />
               Reg. No. {clinic.doctor.registration}
             </p>
+            <p style={{ marginTop: '0.85rem' }}>
+              <a
+                href={clinic.address.googleMapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ color: 'var(--gold-mist)' }}
+              >
+                Find us on Google Maps
+              </a>
+            </p>
           </div>
 
           <div>
